@@ -1,0 +1,6 @@
+{
+  "name": "Nosso Amor — Presente Romântico",
+  "description": "Um presente romântico interativo em tons de rosa e dourado com carta de amor, rosas de todas as cores, pétalas caindo, contador de tempo juntos, cartões diários por humor, memórias e trilha sonora suave.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
