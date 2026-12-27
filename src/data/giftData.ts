@@ -83,7 +83,7 @@ export interface GiftProfile {
   letterClosing: string;
 }
 
-export const HERO_BOUQUET_IMAGE = '/assets/aistudio/IMG_8251_050513f2.jpg';
+export const HERO_BOUQUET_IMAGE = import.meta.env.BASE_URL + 'assets/aistudio/IMG_8251_050513f2.jpg';
 
 export const DEFAULT_PROFILE: GiftProfile = {
   wifeName: 'Meu Amor',
@@ -494,7 +494,7 @@ export const DEFAULT_MEMORIES: PhotoMemory[] = [
     location: 'Nosso casamento',
     caption:
       'Um beijo de pura alegria, o buquê erguido e o coração transbordando a certeza de que começava ali a fase mais linda das nossas vidas.',
-    imageUrl: '/assets/aistudio/DSC04946_37fb9467.jpg',
+    imageUrl: import.meta.env.BASE_URL + 'assets/aistudio/DSC04946_37fb9467.jpg',
     aspect: 'wide',
     objectPosition: '50% 22%',
   },
@@ -505,7 +505,7 @@ export const DEFAULT_MEMORIES: PhotoMemory[] = [
     location: 'Abraço de lar',
     caption:
       'Você encostada em mim com esse sorriso sereno é a imagem exata do que significa felicidade verdadeira na minha vida.',
-    imageUrl: '/assets/aistudio/IMG_8213_d0e4d95c.jpg',
+    imageUrl: import.meta.env.BASE_URL + 'assets/aistudio/IMG_8213_d0e4d95c.jpg',
     aspect: 'tall',
     objectPosition: '50% 18%',
   },
@@ -516,7 +516,7 @@ export const DEFAULT_MEMORIES: PhotoMemory[] = [
     location: 'Sob as flores e luzes',
     caption:
       'Entre luzes douradas e flores, o tempo parou no instante em que nos tornamos um só — um momento que vou guardar para sempre.',
-    imageUrl: '/assets/aistudio/DSC04873_89594d55.jpg',
+    imageUrl: import.meta.env.BASE_URL + 'assets/aistudio/DSC04873_89594d55.jpg',
     aspect: 'tall',
     objectPosition: '50% 34%',
   },
@@ -527,7 +527,7 @@ export const DEFAULT_MEMORIES: PhotoMemory[] = [
     location: 'Só nós dois',
     caption:
       'Quando olho nos seus olhos e vejo esse brilho, sinto que o resto do mundo silencia e só existe o nosso amor.',
-    imageUrl: '/assets/aistudio/IMG_8251_050513f2.jpg',
+    imageUrl: import.meta.env.BASE_URL + 'assets/aistudio/IMG_8251_050513f2.jpg',
     aspect: 'wide',
     objectPosition: '50% 30%',
   },
@@ -538,7 +538,7 @@ export const DEFAULT_MEMORIES: PhotoMemory[] = [
     location: 'O instante inesquecível',
     caption:
       'Não deu para segurar a emoção ao ver o amor da minha vida entrando — ali eu tive a certeza mais bonita de todas.',
-    imageUrl: '/assets/aistudio/DSC04517_5e66402b.jpg',
+    imageUrl: import.meta.env.BASE_URL + 'assets/aistudio/DSC04517_5e66402b.jpg',
     aspect: 'wide',
     objectPosition: '50% 20%',
   },
@@ -549,7 +549,7 @@ export const DEFAULT_MEMORIES: PhotoMemory[] = [
     location: 'A doçura do nosso dia',
     caption:
       'Até nos gestos mais simples, o nosso olhar já diz tudo: somos parceiros, melhores amigos e apaixonados para sempre.',
-    imageUrl: '/assets/aistudio/DSC05556_101097bd.jpg',
+    imageUrl: import.meta.env.BASE_URL + 'assets/aistudio/DSC05556_101097bd.jpg',
     aspect: 'tall',
     objectPosition: '50% 20%',
   },
